@@ -1,0 +1,95 @@
+{
+  "rest": {
+    "repo": "Besty0728/Unity-Skills",
+    "commit": "1a71ffe09c01a36959abcc061fd3b4196cc73124",
+    "paths": [
+      "SkillsForUnity/unity-skills~"
+    ]
+  },
+  "studio": {
+    "repo": "Donchitos/Claude-Code-Game-Studios",
+    "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+    "paths": [
+      ".claude/skills",
+      ".claude/docs",
+      ".claude/engines",
+      ".claude/genres",
+      ".claude/agents"
+    ],
+    "requires": [
+      ".claude/docs/templates/art-bible.md",
+      ".claude/docs/automation-modes.md"
+    ]
+  },
+  "mcp": {
+    "repo": "IvanMurzak/Unity-MCP",
+    "commit": "24b9bbd810c822295f64349f0c29024b8bb4edf5",
+    "paths": [
+      "templates"
+    ]
+  },
+  "unity": {
+    "repo": "Unity-Technologies/skills",
+    "commit": "cff9fb23159638065805a5f9b96dc89674ad5536",
+    "paths": [
+      "skills"
+    ]
+  },
+  "sprite": {
+    "repo": "aldegad/sprite-gen",
+    "commit": "58727c80c8e9ef93872867d6654145f700d80bb7",
+    "paths": [
+      "scripts",
+      "sprite_gen",
+      "docs"
+    ]
+  },
+  "blender": {
+    "repo": "arjun988/blender-skills",
+    "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+    "paths": [
+      ".claude/skills"
+    ]
+  },
+  "core": {
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "70affc740b0922045f13f673e582c9605b3e7069",
+    "paths": [
+      "router",
+      "skills",
+      "templates"
+    ],
+    "requires": [
+      "skills/workflows/game-loop/scripts/game_loop.py",
+      "skills/web-engines/web-game-playtest/scripts/playtest.mjs"
+    ]
+  },
+  "godo": {
+    "repo": "htdt/godogen",
+    "commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+    "paths": [
+      "skills"
+    ]
+  },
+  "web": {
+    "repo": "openai/plugins",
+    "commit": "9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4",
+    "paths": [
+      "plugins/game-studio"
+    ]
+  },
+  "phaser": {
+    "repo": "phaserjs/phaser",
+    "commit": "f23171b8caf432b53c2600fe4bfdb40a608ea08e",
+    "paths": [
+      "skills"
+    ]
+  },
+  "scenario": {
+    "repo": "scenario-labs/skills",
+    "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+    "paths": [
+      "skills"
+    ]
+  }
+}

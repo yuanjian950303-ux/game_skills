@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>星轨</title><script src="./title.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#070c21;color:#edfaff;font:600 17px system-ui;display:grid;place-items:center;height:100vh;height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);overflow:hidden;user-select:none}
+main{position:relative;height:100%;width:100%;min-height:0;display:grid;place-items:center;container-type:size}
+canvas{position:absolute;width:min(100cqw,60cqh);aspect-ratio:3/5;background:linear-gradient(#101436,#174367);touch-action:none}
+header,section{position:absolute;width:min(100cqw,60cqh);padding:4cqh 2.5cqh;text-align:center}
+header{top:0;display:flex;justify-content:space-between;align-items:center;font-variant-numeric:tabular-nums;pointer-events:none}
+section{background:#09142de8}h1{margin:0;font-size:clamp(24px,6cqh,48px)}p{color:#b0d6ee;font-size:clamp(12px,2.4cqh,18px)}
+button{font:inherit;border:none;border-radius:24px;padding:10px 25px;background:#75ffdc;color:#11263b;pointer-events:auto}
+#pause{background:#213963;color:white;padding:8px 14px}
+</style></head><body><main>
+<canvas width="720" height="1200" aria-label="点击目标轨道或用左右键移动"></canvas>
+<header><output>0</output><button id="pause" hidden>暂停</button></header>
+<section><h1></h1><p>轻触轨道或按 ← →，避开珊瑚色陨石</p><button id="go">开始</button></section>
+</main><script src="./game.js"></script></body></html>
