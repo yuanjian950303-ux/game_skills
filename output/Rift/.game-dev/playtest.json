@@ -1,0 +1,1 @@
+{"viewport":[1280,720],"steps":[{"down":"j"},{"expectState":{"mode":"play","loaded":true,"score":300}},{"up":"j"},{"capture":"blast"},{"press":"Escape"},{"expectState":{"mode":"pause"}},{"capture":"pause"},{"click":"#resume"},{"expectState":{"mode":"play"}},{"capture":"back"}]}

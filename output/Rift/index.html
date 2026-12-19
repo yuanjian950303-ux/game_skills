@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>裂谷突击 · Rift Strike</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#030f17;display:grid;place-items:center;height:100dvh;overflow:hidden;color:white;font:700 16px system-ui}
+main{position:relative;width:min(100vw,177.77778dvh);aspect-ratio:16/9;container-type:inline-size;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;display:block}
+button{color:white;background:#061928df;border:1px solid #b2e9f988;cursor:pointer;border-radius:9%;width:3.45cqw;height:3.45cqw;display:grid;place-items:center;padding:0}
+button:hover,button:active,.down{background:#147b92}
+nav{position:absolute;top:3.4%;right:2.4%;display:flex;gap:.7cqw}
+svg{width:55%;fill:currentColor}
+aside{display:none;position:absolute;bottom:4%;left:3%;right:3%;gap:1.4cqw;pointer-events:none;align-items:flex-end}
+aside button{width:8.6cqw;height:8.6cqw;border-radius:50%;pointer-events:auto;font-size:3cqw;background:#031629aa;border:2px solid #fff9}
+#jump{margin-left:auto}#fire{background:#ff601ae6;width:10cqw;height:10cqw}#fire.down{background:#ffc252}
+#overlay{position:absolute;inset:0;background:#021324a6;display:flex;align-items:center;justify-content:center;flex-direction:column;text-shadow:0 .3cqw .6cqw #0006}
+#overlay[hidden]{display:none}h1{font-size:5cqw;margin:0;letter-spacing:.4cqw}p{font-size:1.45cqw;color:#d1faff}
+#resume{font:bold 1.6cqw system-ui;border:0;width:16cqw;height:4cqw;background:#ff682a;border-radius:.3cqw;margin-top:1cqw}
+@media(pointer:coarse){aside{display:flex}nav button{width:5cqw;height:5cqw}}
+.skill{font-size:1.65cqw;width:6.7cqw;height:6.7cqw;border:1.5px solid cyan}.skill[data-key=q]{margin-left:auto}
+#intro{position:absolute;inset:0;background:linear-gradient(100deg,#011322f5 0%,#071a31cd 36%,#08193240 72%);cursor:pointer;overflow:hidden}
+#intro img{height:113%;position:absolute;right:0;bottom:-13%;filter:drop-shadow(4px 0 26px #17f5ff5c)}
+article{position:absolute;left:7%;top:22%;font-size:1.4cqw;letter-spacing:.1cqw}
+article strong{display:block;font:italic 1000 8.6cqw/1.35 system-ui;letter-spacing:-.45cqw;transform:skewX(-7deg);text-shadow:0 5px #218da0}
+article b{color:#7affff;font:italic 900 2.2cqw Arial;letter-spacing:.58cqw}
+article small{display:block;color:#cde8f7;font-size:1.4cqw;margin:2.5cqw 0}
+#enter{background:#ff4b23;border:none;width:21cqw;height:5cqw;border-radius:0;font:bold 2cqw system-ui;transform:skewX(-9deg);box-shadow:6px 5px 0 #ffda82}
+#intro[hidden]{display:none}
+#overlay label{font-size:1.45cqw;display:flex;align-items:center;gap:1.7cqw;line-height:3.4cqw}
+input[type=range]{width:19cqw;accent-color:#47e9eb}
+</style>
+<main><canvas id="sky" width="1440" height="810"></canvas><canvas id="world" width="1440" height="810"></canvas><canvas id="hud" width="1440" height="810" aria-label="裂谷突击，向右突破水电站，摧毁守卫机甲"></canvas>
+<aside><button data-key="a" aria-label="向左">◀</button><button data-key="d" aria-label="向右">▶</button><button data-key="w">↗</button><button class="skill" data-key="q">光束</button><button class="skill" data-key="e">导弹</button><button class="skill" data-key="r">脉冲</button><button id="jump" data-key="k" aria-label="跳跃">↑</button><button id="fire" data-key="j" aria-label="射击">◎</button></aside>
+<nav><button id="sound" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M2 9H6L12 4V20L6 15H2Z"/><path id="wave" fill="none" stroke="white" stroke-width="2" d="M15 8Q19 12 15 16M18 5Q25 12 18 19"/></svg></button><button id="pause" aria-label="暂停"><svg viewBox="0 0 24 24"><path d="M5 4H10V20H5ZM14 4H19V20H14Z"/></svg></button></nav>
+<div id="intro"><img src="assets/ace.png" alt="绯羽"><article><b>RIFT STRIKE</b><strong>裂谷突击</strong><small>强化逐件叠加　·　受伤掉最后一层</small><button id="enter">开始突击　»</button></article></div>
+<div id="overlay" hidden><h1></h1><p></p><label>音乐<input id="musicGain" type="range" value="51"></label><label>音效<input id="fxGain" type="range" value="87"></label><button id="resume"></button></div></main>
+<script src="local.js"></script><script src="world.js"></script><script src="game.js"></script></html>
